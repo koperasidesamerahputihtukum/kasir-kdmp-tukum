@@ -1,0 +1,6 @@
+{
+  "name": "KDMP TUKUM MART",
+  "description": "Sistem Kasir, Persediaan, Pembelian, dan Manajemen Keuangan Koperasi Desa Merah Putih Tukum (Offline PWA).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+  --color-coop-50: #f0fdf4;
+  --color-coop-100: #dcfce7;
+  --color-coop-600: #16a34a;
+  --color-coop-700: #15803d;
+  --color-coop-800: #166534;
+  --color-coop-900: #14532d;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    background-color: #f7f8f7;
+    color: #18221b;
+  }
+
+  button,
+  a,
+  input,
+  select,
+  textarea {
+    outline-color: #15803d;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
